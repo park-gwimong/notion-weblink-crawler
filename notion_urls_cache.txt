@@ -381,3 +381,4 @@ https://medium.com/wantedjobs/%EB%B9%8C%EB%93%9C%EB%A7%8C-%EC%98%AC%EB%A6%AC%EB%
 https://d2.naver.com/helloworld/9583491
 https://medium.com/daangn/from-deployment-time-503s-to-faster-istio-xds-updates-6270d4afe060?source=rss----4505f82a2dbd---4
 https://medium.com/daangn/%EB%B0%B0%ED%8F%AC-%EC%A4%91-503%EC%97%90%EC%84%9C-%EC%8B%9C%EC%9E%91%ED%95%9C-istio-xds-%EC%A0%84%ED%8C%8C-%EC%A7%80%EC%97%B0-%EA%B0%9C%EC%84%A0%EA%B8%B0-b134d4a80b01?source=rss----4505f82a2dbd---4
+https://tech.kakao.com/posts/851

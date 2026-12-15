@@ -398,3 +398,8 @@ https://tech.kakao.com/posts/853
 https://d2.naver.com/helloworld/3951194
 https://medium.com/daangn/improving-the-reliability-of-karrots-inbound-traffic-troubleshooting-timeouts-across-haproxy-31b360e38489?source=rss----4505f82a2dbd---4
 https://medium.com/daangn/%EB%8B%B9%EA%B7%BC%EC%9D%98-inbound-traffic-%EC%95%88%EC%A0%95%EC%84%B1-%ED%96%A5%EC%83%81%EA%B8%B0-haproxy-nlb-istio-ingress-gateway-%EA%B5%AC%EA%B0%84%EC%9D%98-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85-ca60c01af1f1?source=rss----4505f82a2dbd---4
+https://d2.naver.com/helloworld/8385956
+https://tech.kakao.com/posts/855
+https://tech.kakao.com/posts/854
+https://toss.tech/article/securities-llm-gateway
+https://toss.tech/article/nfs-open-close-timeout

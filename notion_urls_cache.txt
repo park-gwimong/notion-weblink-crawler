@@ -405,3 +405,5 @@ https://toss.tech/article/securities-llm-gateway
 https://toss.tech/article/nfs-open-close-timeout
 https://toss.tech/article/securities-ml-platform
 https://toss.tech/article/webrtc-video-verification
+https://tech.kakao.com/posts/856
+https://toss.tech/article/paper-zero-1

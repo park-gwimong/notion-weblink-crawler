@@ -413,3 +413,5 @@ https://toss.tech/article/paper-zero-3
 https://toss.tech/article/dw-pipeline-automation
 https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-create-monitors-3c5a65539c4a?source=rss----4505f82a2dbd---4
 https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4
+https://toss.tech/article/paper-zero-4
+https://medium.com/wantedjobs/po%EC%99%80-%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EA%B0%80-pr%EC%9D%84-%EC%98%AC%EB%A6%AC%EB%8A%94-%ED%8C%80-eaa2b2e03c6b?source=rss----fb47eceee74c---4

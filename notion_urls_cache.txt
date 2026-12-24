@@ -415,3 +415,8 @@ https://medium.com/daangn/building-a-data-monitoring-system-where-anyone-can-cre
 https://medium.com/daangn/%EB%88%84%EA%B5%AC%EB%82%98-%EB%A7%8C%EB%93%A4-%EC%88%98-%EC%9E%88%EB%8A%94-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%EC%B6%95%EA%B8%B0-140fcdb302bc?source=rss----4505f82a2dbd---4
 https://toss.tech/article/paper-zero-4
 https://medium.com/wantedjobs/po%EC%99%80-%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EA%B0%80-pr%EC%9D%84-%EC%98%AC%EB%A6%AC%EB%8A%94-%ED%8C%80-eaa2b2e03c6b?source=rss----fb47eceee74c---4
+https://toss.tech/article/paper-zero-5
+https://medium.com/daangn/16-billion-events-a-day-delivered-in-real-time-to-the-teams-that-need-them-event-bus-e83cc2f9a32e?source=rss----4505f82a2dbd---4
+https://medium.com/daangn/%ED%95%98%EB%A3%A8-160%EC%96%B5-%EA%B1%B4%EC%9D%98-%EC%9D%B4%EB%B2%A4%ED%8A%B8%EB%A5%BC-%ED%95%84%EC%9A%94%ED%95%9C-%ED%8C%80%EC%97%90-%EC%8B%A4%EC%8B%9C%EA%B0%84%EC%9C%BC%EB%A1%9C-event-bus-56851bab985a?source=rss----4505f82a2dbd---4
+https://medium.com/daangn/why-isnt-our-domain-resolving-building-dns-and-rdap-monitoring-at-karrot-65cbe4e46db2?source=rss----4505f82a2dbd---4
+https://medium.com/daangn/dns-%EC%9D%91%EB%8B%B5%EB%B6%80%ED%84%B0-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%A7%8C%EB%A3%8C%EA%B9%8C%EC%A7%80-%EB%8B%B9%EA%B7%BC%EC%9D%98-%EB%8F%84%EB%A9%94%EC%9D%B8-%EB%AA%A8%EB%8B%88%ED%84%B0%EB%A7%81-%EA%B5%AC%EC%B6%95%EA%B8%B0-cb4d2d5d89dd?source=rss----4505f82a2dbd---4
